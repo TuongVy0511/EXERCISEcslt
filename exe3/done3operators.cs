@@ -71,6 +71,7 @@
                 Console.WriteLine("Đây là nguyên âm.");
             else
                 Console.WriteLine("Đây là một ký tự khác hoặc phụ âm.");
+            Console.WriteLine("Hoàn thành");
 
         }
     }
