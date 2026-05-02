@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="exe2/exe2.csproj" />
+  <Project Path="exe3/exe3.csproj" />
+  <Project Path="EXERCISEcslt/ex1.csproj" />
+</Solution>
