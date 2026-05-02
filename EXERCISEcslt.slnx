@@ -1,5 +1,13 @@
 <Solution>
-  <Project Path="exe2/exe2.csproj" />
-  <Project Path="exe3/exe3.csproj" />
-  <Project Path="EXERCISEcslt/ex1.csproj" />
+  <Folder Name="/1/">
+    <Project Path="EXERCISEcslt/ex1.csproj" />
+  </Folder>
+  <Folder Name="/2/">
+    <Project Path="exe2/exe2.csproj" />
+  </Folder>
+  <Folder Name="/3/">
+    <Project Path="ex3.1/exe3.1.csproj" Id="c69c701c-eb48-4bca-90c6-a5d14c382dda" />
+    <Project Path="exe3.2/exe3.2.csproj" Id="b8b93ad2-81cd-4465-ae18-448e7bfcc0e1" />
+    <Project Path="exe3/exe3.csproj" />
+  </Folder>
 </Solution>

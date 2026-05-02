@@ -2,7 +2,7 @@
 {
     internal class done3operaters
     {
-        public static void Main(string[] args)
+        public static void Main_bai1(string[] args)
         {           Console.OutputEncoding = System.Text.Encoding.UTF8;
 
             Console.WriteLine("BÀI 1: MÁY TÍNH CƠ BẢN");
@@ -65,7 +65,7 @@
             Console.Write("Nhập một ký tự: ");
             char kt = char.Parse(Console.ReadLine().ToLower()); 
 
-            if (char.IsDigit(ch))
+            if (char.IsDigit(kt))
                 Console.WriteLine("Đây là chữ số.");
             else if (kt == 'a' || kt == 'e' || kt == 'i' || kt == 'o' || kt == 'u')
                 Console.WriteLine("Đây là nguyên âm.");
