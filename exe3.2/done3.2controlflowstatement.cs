@@ -61,9 +61,56 @@
                 Console.WriteLine(); //xuống hàng và bắt đầu một vòng lặp mới 
             }
 
+            Console.WriteLine("Bài 6: Viết chương trình hiển thị n số hạng của dãy số Harmonic và tính tổng của chúng");
+            Console.Write("Nhập n: ");
+            int n = int.Parse(Console.ReadLine());
+            double s = 0;
+            for (int i = 1; i <= n; i++)
+            {
+                Console.Write($"1/{i} " + (i < n ? "+ " : ""));//lệnh + thêm phía sau được xem như một lệnh else if
+                s += 1.0 / i;
+            }
+            Console.WriteLine($"\nTổng dãy: {s:F2}");//F2 làm tròn đến 2 chữ số thập phân
 
 
+            Console.WriteLine("Bài 7: Tìm các số hoàn hảo (Perfect numbers) trong một khoảng cho trước. ");//(Số hoàn hảo là số có tổng các ước bằng chính nó, ví dụ: 6 = 1 + 2 + 3).
+            Console.Write("Nhập giới hạn để tìm số hoàn hảo: ");
+            int lim = int.Parse(Console.ReadLine());
 
+            Console.WriteLine($"Các số hoàn hảo trong khoảng từ 1 đến {lim} là:");
+
+            // Vòng lặp i: Duyệt qua từng số từ 1 đến lim
+            for (int i = 1; i <= lim; i++)
+            {
+                int tong = 0; // Reset tổng ước về 0 với mỗi số i mới
+
+                // Vòng lặp j: Tìm các ước của số i hiện tại
+                for (int j = 1; j < i; j++)
+                {
+                    if (i % j == 0) // Nếu i chia hết cho j thì j là ước
+                    {
+                        tong += j; // Cộng dồn ước vào tổng
+                    }
+                }
+
+                // Sau khi tìm xong tất cả ước, so sánh tổng với chính số i đó
+                if (tong == i && i != 0)
+                {
+                    Console.WriteLine(i);
+                }
+            }
+
+
+            Console.WriteLine("Bài 8: Kiểm tra một số nhập vào có phải là số nguyên tố (Prime number) hay không.");
+            Console.Write("Nhập số: ");
+            int p = int.Parse(Console.ReadLine());
+            int uoc = 0;
+            for (int i = 1; i <= p; i++)
+            {
+                if (p % i == 0) uoc++;
+            }
+            if (uoc == 2) Console.WriteLine("Đây là số nguyên tố.");
+            else Console.WriteLine("Không phải số nguyên tố.");
         }
     }
 }
